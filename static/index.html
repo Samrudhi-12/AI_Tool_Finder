@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Tool Finder — Find your next tool</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/main.js"></script>
+</head>
+<body>
+<header><a class="brand" href="/"><span class="mark">✦</span> AI Tool Finder</a><span class="header-meta">A project by Samrudhi Katariya</span></header>
+<main>
+<section class="hero">
+<div class="eyebrow"><span></span> TASK-BASED DISCOVERY</div>
+<h1>Find the right AI tool.<br><em>Start with your problem.</em></h1>
+<p>Describe what you're trying to accomplish. Discover relevant tools, why they match, and where to explore them.</p>
+<form id="search-form">
+<label for="query">What do you want to achieve?</label>
+<textarea id="query" rows="3" maxlength="500" placeholder="e.g. I need to turn my research notes into a presentation" required minlength="2"></textarea>
+<div class="form-row"><label for="category" class="category-label">Category <select id="category"><option value="">All categories</option></select></label><button type="submit" id="submit">Find tools <span aria-hidden="true">✦</span></button></div>
+</form>
+<div class="examples"><span>Try:</span><button type="button" data-query="Create slides from research notes">Create a presentation</button><button type="button" data-query="Debug my Python code">Debug Python code</button><button type="button" data-query="Transcribe a team meeting">Transcribe a meeting</button></div>
+</section>
+<section id="results-section" class="section"><div class="section-head"><div><h2 id="results-title">Explore the catalog</h2><p id="status" aria-live="polite">Loading tools...</p></div><button id="reset" class="reset" type="button" hidden>Clear search</button></div><div id="results" class="grid"></div></section>
+<section class="method"><span class="mark">✦</span><div><h2>How it works</h2><p>This version matches your task against a curated catalog using TF-IDF, cosine similarity, and curated phrase expansion. Your search is not sent to a generative AI API. Match scores measure text similarity, not tool quality or guaranteed suitability.</p></div></section>
+</main><footer><span>AI Tool Finder · v0.1</span><span>Independent educational project. Tool features may change.</span></footer>
+</body></html>

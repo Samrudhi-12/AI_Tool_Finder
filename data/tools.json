@@ -1,0 +1,3022 @@
+[
+  {
+    "id": "gamma",
+    "name": "Gamma",
+    "category": "Presentations",
+    "description": "Create slide decks, visual documents and presentation drafts from outlines or notes.",
+    "tasks": [
+      "make a presentation from research notes",
+      "generate pitch deck slides",
+      "create professional slides",
+      "convert outline to slide deck"
+    ],
+    "url": "https://gamma.app/",
+    "source_url": "https://help.gamma.app/en/articles/18343586-what-is-gamma-and-how-do-i-get-started",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "canva",
+    "name": "Canva",
+    "category": "Design",
+    "description": "Design presentations, social graphics, posters and visual content using templates and AI-assisted editing.",
+    "tasks": [
+      "design instagram post poster flyer",
+      "create slides and presentation",
+      "design brand graphics",
+      "make social media content"
+    ],
+    "url": "https://www.canva.com/",
+    "source_url": "https://www.canva.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "firefly",
+    "name": "Adobe Firefly",
+    "category": "Design",
+    "description": "Generate and edit visual assets from text prompts and work with images for creative projects.",
+    "tasks": [
+      "generate images from text prompt",
+      "create AI artwork illustration",
+      "remove or replace image background",
+      "design creative image assets"
+    ],
+    "url": "https://firefly.adobe.com/",
+    "source_url": "https://firefly.adobe.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "category": "Writing & Productivity",
+    "description": "A general-purpose assistant for brainstorming, writing, learning and reasoning through tasks.",
+    "tasks": [
+      "draft email letter blog article",
+      "explain difficult concepts",
+      "brainstorm ideas and plan tasks",
+      "summarize text or rewrite paragraph"
+    ],
+    "url": "https://chatgpt.com/",
+    "source_url": "https://chatgpt.com/overview/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "category": "Writing & Productivity",
+    "description": "Work with text, documents and code for analysis, drafting and problem solving.",
+    "tasks": [
+      "summarize long document",
+      "edit document and improve writing",
+      "analyze text and draft report",
+      "review code or reason through problem"
+    ],
+    "url": "https://claude.ai/",
+    "source_url": "https://support.claude.com/en/articles/8114491-get-started-with-claude",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "category": "Research",
+    "description": "Search and synthesize information from web sources with links to supporting material.",
+    "tasks": [
+      "research topic with citations",
+      "find current information online",
+      "compare sources and facts",
+      "answer questions with references"
+    ],
+    "url": "https://www.perplexity.ai/",
+    "source_url": "https://www.perplexity.ai/hub",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "notebooklm",
+    "name": "NotebookLM",
+    "category": "Research",
+    "description": "Explore supplied source documents, ask questions about them and organize study notes.",
+    "tasks": [
+      "ask questions about uploaded pdf documents",
+      "study from lecture notes",
+      "summarize research papers from sources",
+      "create source grounded notes"
+    ],
+    "url": "https://notebooklm.google.com/",
+    "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "copilot",
+    "name": "GitHub Copilot",
+    "category": "Coding",
+    "description": "Get coding suggestions and assistance inside supported development environments.",
+    "tasks": [
+      "write python code suggestions",
+      "complete code inside IDE",
+      "debug programming error",
+      "generate unit tests for software"
+    ],
+    "url": "https://github.com/features/copilot",
+    "source_url": "https://docs.github.com/en/copilot/get-started/about-github-copilot",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "category": "Coding",
+    "description": "AI-assisted code editor for navigating, explaining and changing codebases.",
+    "tasks": [
+      "edit codebase across multiple files",
+      "debug code and refactor",
+      "AI programming code editor",
+      "understand existing repository"
+    ],
+    "url": "https://cursor.com/",
+    "source_url": "https://prod.cursor.com/product",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "replit",
+    "name": "Replit",
+    "category": "Coding",
+    "description": "Develop and run applications in a browser-based coding environment with AI-assisted development.",
+    "tasks": [
+      "build and deploy web app",
+      "create application prototype",
+      "code browser online editor",
+      "make full stack software project"
+    ],
+    "url": "https://replit.com/",
+    "source_url": "https://docs.replit.com/features/agent/overview",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "category": "Audio & Video",
+    "description": "Produce synthetic spoken audio and narration for projects.",
+    "tasks": [
+      "convert text to speech",
+      "generate natural voiceover narration",
+      "create spoken audio from script",
+      "make audiobook voice"
+    ],
+    "url": "https://elevenlabs.io/",
+    "source_url": "https://elevenlabs.io/docs/overview/intro",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "category": "Audio & Video",
+    "description": "Generate and work with AI-assisted video and visual media.",
+    "tasks": [
+      "generate video from text prompt",
+      "animate still image into video",
+      "create cinematic short video",
+      "make AI motion clips"
+    ],
+    "url": "https://runwayml.com/",
+    "source_url": "https://help.runwayml.com/hc/en-us/articles/37425232841875-Getting-Started-with-Generative-Video",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "descript",
+    "name": "Descript",
+    "category": "Audio & Video",
+    "description": "Record, transcribe and edit video or audio using a text-oriented workflow.",
+    "tasks": [
+      "edit podcast recording",
+      "transcribe video and audio",
+      "remove filler words from recording",
+      "edit video using transcript"
+    ],
+    "url": "https://www.descript.com/",
+    "source_url": "https://www.descript.com/features",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "otter",
+    "name": "Otter.ai",
+    "category": "Audio & Video",
+    "description": "Capture spoken conversations and turn meetings into searchable notes and transcripts.",
+    "tasks": [
+      "transcribe meeting recording",
+      "capture meeting minutes",
+      "summarize team meeting notes",
+      "convert speech conversation to text"
+    ],
+    "url": "https://otter.ai/",
+    "source_url": "https://otter.ai/features",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "huggingface",
+    "name": "Hugging Face",
+    "category": "Machine Learning",
+    "description": "Explore and share machine learning models, datasets and interactive demos.",
+    "tasks": [
+      "find pretrained language model",
+      "discover public machine learning dataset",
+      "deploy machine learning demo",
+      "download NLP transformer model"
+    ],
+    "url": "https://huggingface.co/",
+    "source_url": "https://huggingface.co/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "teachable",
+    "name": "Teachable Machine",
+    "category": "Machine Learning",
+    "description": "Train simple classifiers from examples of images, sounds or poses through a browser.",
+    "tasks": [
+      "train image classifier without code",
+      "recognize objects with pictures",
+      "classify sound or body pose",
+      "build beginner computer vision model"
+    ],
+    "url": "https://teachablemachine.withgoogle.com/",
+    "source_url": "https://teachablemachine.withgoogle.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "grammarly",
+    "name": "Grammarly",
+    "category": "Writing & Productivity",
+    "description": "Review writing for language quality, readability and tone.",
+    "tasks": [
+      "fix grammar and spelling",
+      "proofread english document",
+      "improve tone of professional email",
+      "correct sentence punctuation"
+    ],
+    "url": "https://www.grammarly.com/",
+    "source_url": "https://www.grammarly.com/docs",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "wolfram",
+    "name": "Wolfram Alpha",
+    "category": "Data & Mathematics",
+    "description": "Computational answers for mathematical, scientific and quantitative questions.",
+    "tasks": [
+      "solve mathematical equation",
+      "calculate derivative or integral",
+      "compute statistics",
+      "solve science calculation"
+    ],
+    "url": "https://www.wolframalpha.com/",
+    "source_url": "https://products.wolframalpha.com/api",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "julius",
+    "name": "Julius AI",
+    "category": "Data & Mathematics",
+    "description": "Explore tabular data and ask questions to support analysis and visualizations.",
+    "tasks": [
+      "analyze spreadsheet csv dataset",
+      "create chart from data",
+      "summarize data analysis",
+      "explore statistical data trends"
+    ],
+    "url": "https://julius.ai/",
+    "source_url": "https://julius.ai/product",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "category": "Automation",
+    "description": "Connect supported apps and automate repetitive business workflows.",
+    "tasks": [
+      "automate workflow between apps",
+      "connect form to spreadsheet email",
+      "automate repetitive business process",
+      "create trigger action integrations"
+    ],
+    "url": "https://zapier.com/",
+    "source_url": "https://docs.zapier.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "category": "Writing & Productivity",
+    "description": "Google's multimodal assistant for drafting, brainstorming and reasoning across text and supplied material.",
+    "tasks": [
+      "draft a professional response",
+      "brainstorm ideas for a campaign",
+      "explain a difficult concept"
+    ],
+    "url": "https://gemini.google.com/",
+    "source_url": "https://gemini.google/in/about/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "microsoft-copilot",
+    "name": "Microsoft Copilot",
+    "category": "Writing & Productivity",
+    "description": "Microsoft's general AI assistant for everyday questions and content drafting.",
+    "tasks": [
+      "plan a workday",
+      "compose business email",
+      "explain a topic in plain language"
+    ],
+    "url": "https://copilot.microsoft.com/",
+    "source_url": "https://www.microsoft.com/en/copilot",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "poe",
+    "name": "Poe",
+    "category": "Writing & Productivity",
+    "description": "Access and experiment with a range of AI chatbots through one interface.",
+    "tasks": [
+      "compare chatbot responses",
+      "try alternative AI models",
+      "brainstorm with different assistants"
+    ],
+    "url": "https://poe.com/",
+    "source_url": "https://poe.com/poe",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "pi",
+    "name": "Pi",
+    "category": "Writing & Productivity",
+    "description": "A conversational assistant designed around natural dialogue and everyday support.",
+    "tasks": [
+      "talk through a decision",
+      "reflect on a personal goal",
+      "practice conversational questions"
+    ],
+    "url": "https://pi.ai/",
+    "source_url": "https://help.pi.ai/en/articles/17340753-draft-with-pi-faq",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "jasper",
+    "name": "Jasper",
+    "category": "Writing & Productivity",
+    "description": "Marketing-focused AI writing platform supporting branded content creation.",
+    "tasks": [
+      "draft promotional campaign copy",
+      "write brand aligned product descriptions",
+      "create marketing content briefs"
+    ],
+    "url": "https://www.jasper.ai/",
+    "source_url": "https://www.jasper.ai/brand",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "copy-ai",
+    "name": "Copy.ai",
+    "category": "Writing & Productivity",
+    "description": "AI-assisted go-to-market content and workflow platform.",
+    "tasks": [
+      "draft sales outreach",
+      "automate marketing copy workflow",
+      "generate product messaging"
+    ],
+    "url": "https://www.copy.ai/",
+    "source_url": "https://www.copy.ai/platform/platform-components",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "writesonic",
+    "name": "Writesonic",
+    "category": "Writing & Productivity",
+    "description": "AI tools for online content creation and search-oriented marketing work.",
+    "tasks": [
+      "draft SEO article",
+      "outline blog content",
+      "create landing page copy"
+    ],
+    "url": "https://writesonic.com/",
+    "source_url": "https://docs.writesonic.com/docs/what-is-writesonic",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "rytr",
+    "name": "Rytr",
+    "category": "Writing & Productivity",
+    "description": "Writing assistant for short-form business and creative text.",
+    "tasks": [
+      "generate product captions",
+      "draft social media copy",
+      "rewrite short marketing text"
+    ],
+    "url": "https://rytr.me/",
+    "source_url": "https://rytr.me/products",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "wordtune",
+    "name": "Wordtune",
+    "category": "Writing & Productivity",
+    "description": "Writing assistance for rephrasing text and adjusting tone and clarity.",
+    "tasks": [
+      "paraphrase paragraph",
+      "make email more formal",
+      "rewrite a sentence clearly"
+    ],
+    "url": "https://www.wordtune.com/",
+    "source_url": "https://www.wordtune.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "quillbot",
+    "name": "QuillBot",
+    "category": "Writing & Productivity",
+    "description": "Writing toolkit for paraphrasing, grammar review and summaries.",
+    "tasks": [
+      "rephrase academic text",
+      "check grammar in essay",
+      "summarize a written passage"
+    ],
+    "url": "https://quillbot.com/",
+    "source_url": "https://quillbot.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "sudowrite",
+    "name": "Sudowrite",
+    "category": "Writing & Productivity",
+    "description": "Creative writing assistant focused on fiction development.",
+    "tasks": [
+      "overcome novelist writer block",
+      "develop fictional character descriptions",
+      "brainstorm plot scenes"
+    ],
+    "url": "https://www.sudowrite.com/",
+    "source_url": "https://docs.sudowrite.com/getting-started/dQph1snuwbfMWG9wRjsNug/what-is-sudowrite/iwppfTjfffZTFaa7eBzJoQ",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "notion-ai",
+    "name": "Notion AI",
+    "category": "Writing & Productivity",
+    "description": "AI assistance within a shared document and knowledge workspace.",
+    "tasks": [
+      "summarize workspace notes",
+      "draft project documentation",
+      "answer questions about team knowledge"
+    ],
+    "url": "https://www.notion.com/product/ai",
+    "source_url": "https://www.notion.com/product/ai",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "coda-ai",
+    "name": "Coda AI",
+    "category": "Writing & Productivity",
+    "description": "AI features in collaborative documents and tables.",
+    "tasks": [
+      "summarize team project notes",
+      "generate content in a document table",
+      "organize action items"
+    ],
+    "url": "https://coda.io/product/ai",
+    "source_url": "https://help.coda.io/hc/en-us/articles/39555802361613-Coda-AI-features",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "clickup-brain",
+    "name": "ClickUp Brain",
+    "category": "Writing & Productivity",
+    "description": "AI assistant integrated with project and work management.",
+    "tasks": [
+      "summarize task updates",
+      "draft project status report",
+      "find context in workspace tasks"
+    ],
+    "url": "https://clickup.com/brain",
+    "source_url": "https://help.clickup.com/hc/en-us/articles/12578085238039-What-is-ClickUp-AI",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "asana-ai",
+    "name": "Asana AI",
+    "category": "Writing & Productivity",
+    "description": "AI-assisted project management and workflow support.",
+    "tasks": [
+      "summarize project progress",
+      "identify project next steps",
+      "organize team task updates"
+    ],
+    "url": "https://asana.com/product/ai",
+    "source_url": "https://asana.com/product/ai",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "motion",
+    "name": "Motion",
+    "category": "Writing & Productivity",
+    "description": "Intelligent calendar and task planning with automated scheduling.",
+    "tasks": [
+      "schedule tasks around meetings",
+      "prioritize workload",
+      "plan a busy calendar"
+    ],
+    "url": "https://www.usemotion.com/",
+    "source_url": "https://www.usemotion.com/help/getting-started/navigation-basics/navigating-motion-features/navigating-project-management-features",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "deepl-write",
+    "name": "DeepL Write",
+    "category": "Writing & Productivity",
+    "description": "Writing assistant for improving phrasing, style and language quality.",
+    "tasks": [
+      "polish formal correspondence",
+      "improve English or German writing",
+      "rewrite sentence tone"
+    ],
+    "url": "https://www.deepl.com/write",
+    "source_url": "https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "deepl-translator",
+    "name": "DeepL Translator",
+    "category": "Writing & Productivity",
+    "description": "Machine translation tool for text and supported document formats.",
+    "tasks": [
+      "translate a business document",
+      "translate multilingual emails",
+      "understand foreign language text"
+    ],
+    "url": "https://www.deepl.com/translator",
+    "source_url": "https://www.deepl.com/en/products/translator",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "languagetool",
+    "name": "LanguageTool",
+    "category": "Writing & Productivity",
+    "description": "Multilingual writing checker for grammar, spelling and style.",
+    "tasks": [
+      "proofread French or German text",
+      "correct spelling in document",
+      "check language style"
+    ],
+    "url": "https://languagetool.org/",
+    "source_url": "https://help.languagetool.org/hc/en-us/articles/39254517614999-What-is-the-LanguageTool-Editor",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "hyperwrite",
+    "name": "HyperWrite",
+    "category": "Writing & Productivity",
+    "description": "AI writing and productivity assistant for drafting and research-oriented tasks.",
+    "tasks": [
+      "draft a response",
+      "brainstorm article ideas",
+      "improve a rough paragraph"
+    ],
+    "url": "https://www.hyperwriteai.com/",
+    "source_url": "https://www.hyperwriteai.com/ai-document-editor",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "windsurf",
+    "name": "Windsurf",
+    "category": "Coding",
+    "description": "AI-assisted development environment for editing and understanding software projects.",
+    "tasks": [
+      "implement code changes across files",
+      "debug a codebase",
+      "generate application code"
+    ],
+    "url": "https://windsurf.com/",
+    "source_url": "https://windsurf.com/compare/windsurf-vs-cursor",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "tabnine",
+    "name": "Tabnine",
+    "category": "Coding",
+    "description": "AI coding assistance for supported IDEs and software development workflows.",
+    "tasks": [
+      "autocomplete code",
+      "explain code in editor",
+      "generate programming functions"
+    ],
+    "url": "https://www.tabnine.com/",
+    "source_url": "https://docs.tabnine.com/main",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "amazon-q-developer",
+    "name": "Amazon Q Developer",
+    "category": "Coding",
+    "description": "AI development assistant for software and AWS-related engineering work.",
+    "tasks": [
+      "develop AWS application",
+      "understand cloud code",
+      "troubleshoot software development tasks"
+    ],
+    "url": "https://aws.amazon.com/q/developer/",
+    "source_url": "https://aws.amazon.com/q/developer/build/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "sourcegraph-cody",
+    "name": "Sourcegraph Cody",
+    "category": "Coding",
+    "description": "Code assistant for understanding and navigating source repositories.",
+    "tasks": [
+      "understand large codebase",
+      "search for code context",
+      "explain repository functions"
+    ],
+    "url": "https://sourcegraph.com/cody",
+    "source_url": "https://sourcegraph.com/docs/cody",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "v0",
+    "name": "v0",
+    "category": "Coding",
+    "description": "AI-assisted interface and web application generation from descriptions.",
+    "tasks": [
+      "generate React user interface",
+      "prototype dashboard layout",
+      "build web frontend from prompt"
+    ],
+    "url": "https://v0.app/",
+    "source_url": "https://v0.app/docs",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "bolt-new",
+    "name": "Bolt.new",
+    "category": "Coding",
+    "description": "Browser-based AI-assisted software creation environment.",
+    "tasks": [
+      "build a web application prototype",
+      "generate front end and backend code",
+      "iterate on website in browser"
+    ],
+    "url": "https://bolt.new/",
+    "source_url": "https://support.bolt.new/building/agents",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "lovable",
+    "name": "Lovable",
+    "category": "Coding",
+    "description": "Prompt-driven web application development platform.",
+    "tasks": [
+      "create a functional web app from requirements",
+      "prototype product workflow",
+      "build an interactive SaaS interface"
+    ],
+    "url": "https://lovable.dev/",
+    "source_url": "https://docs.lovable.dev/introduction/welcome",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "devin",
+    "name": "Devin",
+    "category": "Coding",
+    "description": "AI software engineering agent for executing development tasks.",
+    "tasks": [
+      "investigate a software issue",
+      "implement repository changes",
+      "automate software engineering work"
+    ],
+    "url": "https://devin.ai/",
+    "source_url": "https://docs.devin.ai/get-started/devin-intro",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "coderabbit",
+    "name": "CodeRabbit",
+    "category": "Coding",
+    "description": "AI-assisted review of code changes and pull requests.",
+    "tasks": [
+      "review pull request for bugs",
+      "provide code review feedback",
+      "summarize proposed changes"
+    ],
+    "url": "https://www.coderabbit.ai/",
+    "source_url": "https://www.coderabbit.ai/FAQ",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "aider",
+    "name": "Aider",
+    "category": "Coding",
+    "description": "Terminal-based AI pair programming for project files and Git repositories.",
+    "tasks": [
+      "edit files using coding prompts",
+      "refactor project from terminal",
+      "fix tests with AI coding assistant"
+    ],
+    "url": "https://aider.chat/",
+    "source_url": "https://aider.chat/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "continue",
+    "name": "Continue",
+    "category": "Coding",
+    "description": "Open-source AI coding assistance and configurable development workflows.",
+    "tasks": [
+      "connect language models to IDE",
+      "customize code assistant",
+      "explain source code"
+    ],
+    "url": "https://www.continue.dev/",
+    "source_url": "https://docs.continue.dev/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "jetbrains-ai",
+    "name": "JetBrains AI",
+    "category": "Coding",
+    "description": "AI development tools integrated into JetBrains IDEs.",
+    "tasks": [
+      "get code explanations in PyCharm",
+      "suggest implementation in IDE",
+      "generate test code"
+    ],
+    "url": "https://www.jetbrains.com/ai/",
+    "source_url": "https://www.jetbrains.com/help/ai-assistant/about-ai-assistant.html",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "qodo",
+    "name": "Qodo",
+    "category": "Coding",
+    "description": "AI-assisted code quality and review tools for software teams.",
+    "tasks": [
+      "review generated code",
+      "improve software testing",
+      "identify code quality issues"
+    ],
+    "url": "https://www.qodo.ai/",
+    "source_url": "https://docs.qodo.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "blackbox-ai",
+    "name": "Blackbox AI",
+    "category": "Coding",
+    "description": "AI coding assistant for generating and reasoning about software code.",
+    "tasks": [
+      "generate programming snippets",
+      "debug source code",
+      "ask software development questions"
+    ],
+    "url": "https://www.blackbox.ai/",
+    "source_url": "https://docs.blackbox.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "bito",
+    "name": "Bito",
+    "category": "Coding",
+    "description": "AI-assisted code review tools for development teams.",
+    "tasks": [
+      "review pull requests automatically",
+      "identify code review findings",
+      "improve software review workflow"
+    ],
+    "url": "https://bito.ai/",
+    "source_url": "https://docs.bito.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "snyk-deepcode-ai",
+    "name": "Snyk DeepCode AI",
+    "category": "Coding",
+    "description": "AI-supported analysis and remediation guidance for application security.",
+    "tasks": [
+      "identify vulnerabilities in source code",
+      "review insecure coding patterns",
+      "understand suggested remediation"
+    ],
+    "url": "https://snyk.io/platform/deepcode-ai/",
+    "source_url": "https://snyk.io/platform/deepcode-ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "codacy",
+    "name": "Codacy",
+    "category": "Coding",
+    "description": "Automated code quality and AI-assisted code review platform.",
+    "tasks": [
+      "check pull request quality",
+      "identify code smells",
+      "track repository quality issues"
+    ],
+    "url": "https://www.codacy.com/",
+    "source_url": "https://docs.codacy.com/codacy-ai/codacy-ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "pieces",
+    "name": "Pieces",
+    "category": "Coding",
+    "description": "Developer productivity tools for capturing and retrieving coding context.",
+    "tasks": [
+      "retrieve earlier code snippets",
+      "organize development knowledge",
+      "recall project coding context"
+    ],
+    "url": "https://pieces.app/",
+    "source_url": "https://docs.pieces.app/products",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "appsmith-ai",
+    "name": "Appsmith AI",
+    "category": "Coding",
+    "description": "Low-code platform with AI capabilities for building internal business applications.",
+    "tasks": [
+      "build an internal dashboard",
+      "connect business data to UI",
+      "create a workflow app with AI assistance"
+    ],
+    "url": "https://www.appsmith.com/",
+    "source_url": "https://www.appsmith.com/blog/monthly-round-up-august-2026",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "vercel-ai-sdk",
+    "name": "Vercel AI SDK",
+    "category": "Coding",
+    "description": "Developer library for integrating model-driven features into JavaScript applications.",
+    "tasks": [
+      "build an AI chatbot UI",
+      "stream language model output",
+      "integrate model tools in web app"
+    ],
+    "url": "https://ai-sdk.dev/",
+    "source_url": "https://ai-sdk.dev/docs/introduction",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "midjourney",
+    "name": "Midjourney",
+    "category": "Design",
+    "description": "Generative image system for producing visual concepts and artwork from prompts.",
+    "tasks": [
+      "generate concept art from description",
+      "create illustrative moodboard",
+      "explore visual design styles"
+    ],
+    "url": "https://www.midjourney.com/",
+    "source_url": "https://docs.midjourney.com/hc/en-us/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "leonardo-ai",
+    "name": "Leonardo.Ai",
+    "category": "Design",
+    "description": "AI image generation and editing platform for creative assets.",
+    "tasks": [
+      "generate concept illustrations",
+      "create game visual assets",
+      "produce product concept images"
+    ],
+    "url": "https://leonardo.ai/",
+    "source_url": "https://leonardo.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "ideogram",
+    "name": "Ideogram",
+    "category": "Design",
+    "description": "Image generation tool designed for visuals including text in images.",
+    "tasks": [
+      "design typography image",
+      "generate poster with text",
+      "produce visual logo concept"
+    ],
+    "url": "https://ideogram.ai/",
+    "source_url": "https://ideogram.ai/features/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "recraft",
+    "name": "Recraft",
+    "category": "Design",
+    "description": "Generative design platform supporting vector and raster graphics.",
+    "tasks": [
+      "create vector style graphics",
+      "generate illustration sets",
+      "design visual brand concepts"
+    ],
+    "url": "https://www.recraft.ai/",
+    "source_url": "https://www.recraft.ai/about",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "krea",
+    "name": "Krea",
+    "category": "Design",
+    "description": "Generative creative tools for image experimentation and enhancement.",
+    "tasks": [
+      "develop image concepts",
+      "enhance generated imagery",
+      "explore visual styles in real time"
+    ],
+    "url": "https://www.krea.ai/",
+    "source_url": "https://www.krea.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "freepik-ai-suite",
+    "name": "Magnific (formerly Freepik)",
+    "category": "Design",
+    "description": "AI creative platform for generating and editing images, video and other media.",
+    "tasks": [
+      "generate stock style illustration",
+      "create product visuals",
+      "edit generated image"
+    ],
+    "url": "https://www.magnific.com/ai",
+    "source_url": "https://www.magnific.com/ai/docs/freepik-is-now-magnific",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "photoroom",
+    "name": "Photoroom",
+    "category": "Design",
+    "description": "AI-assisted photo editing focused on product and commercial imagery.",
+    "tasks": [
+      "remove product photo background",
+      "create ecommerce product scene",
+      "edit product listing photos"
+    ],
+    "url": "https://www.photoroom.com/",
+    "source_url": "https://help.photoroom.com/en/articles/9626719-what-is-photoroom",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "remove-bg",
+    "name": "remove.bg",
+    "category": "Design",
+    "description": "Automated image background removal service.",
+    "tasks": [
+      "remove background from portrait",
+      "isolate product in photo",
+      "create transparent PNG image"
+    ],
+    "url": "https://www.remove.bg/",
+    "source_url": "https://www.remove.bg/help/a/what-is-remove-bg-",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "topaz-photo",
+    "name": "Topaz Photo",
+    "category": "Design",
+    "description": "AI-powered photo enhancement tools including noise reduction and upscaling.",
+    "tasks": [
+      "upscale low resolution photograph",
+      "reduce noise in image",
+      "enhance image sharpness"
+    ],
+    "url": "https://www.topazlabs.com/",
+    "source_url": "https://www.topazlabs.com/topaz-photo",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "luminar-neo",
+    "name": "Luminar Neo",
+    "category": "Design",
+    "description": "AI-assisted photography editing software for image enhancements.",
+    "tasks": [
+      "enhance portrait lighting",
+      "replace sky in photograph",
+      "adjust landscape photo"
+    ],
+    "url": "https://skylum.com/luminar",
+    "source_url": "https://skylum.com/luminar-neo-features",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "picsart",
+    "name": "Picsart",
+    "category": "Design",
+    "description": "Creative photo and graphic editing platform with generative AI tools.",
+    "tasks": [
+      "edit social media photo",
+      "generate creative image assets",
+      "create promotional graphic"
+    ],
+    "url": "https://picsart.com/",
+    "source_url": "https://picsart.com/photo-editor/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "fotor",
+    "name": "Fotor",
+    "category": "Design",
+    "description": "Online design and image editing tools with AI-powered enhancements.",
+    "tasks": [
+      "retouch portrait photo",
+      "generate image from prompt",
+      "create poster design"
+    ],
+    "url": "https://www.fotor.com/",
+    "source_url": "https://www.fotor.com/features/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "pixlr",
+    "name": "Pixlr",
+    "category": "Design",
+    "description": "Online photo editor with AI-assisted image generation and editing features.",
+    "tasks": [
+      "remove unwanted background",
+      "edit image online",
+      "generate creative visual composition"
+    ],
+    "url": "https://pixlr.com/",
+    "source_url": "https://pixlr.com/express/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "clipdrop",
+    "name": "Clipdrop",
+    "category": "Design",
+    "description": "AI-powered visual editing toolkit for transforming images.",
+    "tasks": [
+      "clean unwanted objects from image",
+      "generate visual assets",
+      "enhance image resolution"
+    ],
+    "url": "https://clipdrop.co/",
+    "source_url": "https://clipdrop.co/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "figma-ai",
+    "name": "Figma AI",
+    "category": "Design",
+    "description": "AI-assisted interface design features in Figma.",
+    "tasks": [
+      "explore application interface concepts",
+      "generate design copy",
+      "find or organize design assets"
+    ],
+    "url": "https://www.figma.com/ai/",
+    "source_url": "https://help.figma.com/hc/en-us/articles/23870272542231-Get-started-with-Figma-AI",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "uizard",
+    "name": "Uizard",
+    "category": "Design",
+    "description": "AI-assisted interface and wireframe design tool.",
+    "tasks": [
+      "turn rough sketch into UI concept",
+      "design mobile app wireframe",
+      "prototype website interface"
+    ],
+    "url": "https://uizard.io/",
+    "source_url": "https://uizard.io/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "relume",
+    "name": "Relume",
+    "category": "Design",
+    "description": "AI-assisted website planning and wireframe creation.",
+    "tasks": [
+      "generate website sitemap",
+      "create landing page wireframe",
+      "plan website sections"
+    ],
+    "url": "https://www.relume.io/",
+    "source_url": "https://community.relume.io/x/getting-started/msg_RJ9dnTgn9Tu4/launching-my-first-website-with-webflow-and-next-s",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "framer",
+    "name": "Framer",
+    "category": "Design",
+    "description": "Website creation platform with AI-supported design workflows.",
+    "tasks": [
+      "create website concept",
+      "design responsive landing page",
+      "publish website prototype"
+    ],
+    "url": "https://www.framer.com/",
+    "source_url": "https://www.framer.com/ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "webflow-ai",
+    "name": "Webflow AI",
+    "category": "Design",
+    "description": "AI features for website building and content workflows.",
+    "tasks": [
+      "create website design",
+      "draft website copy",
+      "support visual web development"
+    ],
+    "url": "https://webflow.com/ai",
+    "source_url": "https://help.webflow.com/hc/en-us/articles/34297897805715-Webflow-AI-overview",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "looka",
+    "name": "Looka",
+    "category": "Design",
+    "description": "AI-assisted logo and visual brand identity design.",
+    "tasks": [
+      "generate logo concepts",
+      "explore brand colors",
+      "create business brand kit"
+    ],
+    "url": "https://looka.com/",
+    "source_url": "https://looka.com/blog/what-is-looka-and-how-does-it-work/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "luma-dream-machine",
+    "name": "Luma Dream Machine",
+    "category": "Audio & Video",
+    "description": "Generative video and image creation platform.",
+    "tasks": [
+      "turn image into motion clip",
+      "create short generative video",
+      "visualize cinematic scene"
+    ],
+    "url": "https://lumalabs.ai/dream-machine",
+    "source_url": "https://lumalabs.ai/news/ray3-modify",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "pika",
+    "name": "Pika",
+    "category": "Audio & Video",
+    "description": "Generative video tool for creating and transforming clips.",
+    "tasks": [
+      "animate image from prompt",
+      "generate short video scene",
+      "apply creative video effects"
+    ],
+    "url": "https://pika.art/",
+    "source_url": "https://pika.art/apps/pika-2-5",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "kling-ai",
+    "name": "Kling AI",
+    "category": "Audio & Video",
+    "description": "Generative video and image creation service.",
+    "tasks": [
+      "generate video from text",
+      "animate reference image",
+      "produce cinematic visual clip"
+    ],
+    "url": "https://kling.ai/",
+    "source_url": "https://kling.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "hailuo-ai",
+    "name": "Hailuo AI",
+    "category": "Audio & Video",
+    "description": "AI video generation for motion-based visual content.",
+    "tasks": [
+      "create AI video from prompt",
+      "animate still reference",
+      "generate imaginative moving scene"
+    ],
+    "url": "https://hailuoai.video/",
+    "source_url": "https://www.minimax.io/news/minimax-hailuo-23",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "heygen",
+    "name": "HeyGen",
+    "category": "Audio & Video",
+    "description": "AI-assisted avatar video and video translation tools.",
+    "tasks": [
+      "create presenter avatar video",
+      "localize spoken video",
+      "generate training presenter content"
+    ],
+    "url": "https://www.heygen.com/",
+    "source_url": "https://www.heygen.com/en-in/what-is-heygen",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "synthesia",
+    "name": "Synthesia",
+    "category": "Audio & Video",
+    "description": "AI avatar video platform for instructional and business communication.",
+    "tasks": [
+      "produce employee training video",
+      "create talking presenter",
+      "convert script into instructional video"
+    ],
+    "url": "https://www.synthesia.io/",
+    "source_url": "https://help.synthesia.io/en/articles/9994493-what-is-synthesia",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "d-id",
+    "name": "D-ID",
+    "category": "Audio & Video",
+    "description": "Tools for animating digital presenters and creating avatar video experiences.",
+    "tasks": [
+      "animate talking digital presenter",
+      "create synthetic presenter video",
+      "build interactive avatar experience"
+    ],
+    "url": "https://www.d-id.com/",
+    "source_url": "https://www.d-id.com/features/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "colossyan",
+    "name": "Colossyan",
+    "category": "Audio & Video",
+    "description": "AI avatar video creation for learning and enterprise content.",
+    "tasks": [
+      "convert training script to video",
+      "create learning module with avatar",
+      "generate workplace training presenter"
+    ],
+    "url": "https://www.colossyan.com/",
+    "source_url": "https://www.colossyan.com/features/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "veed",
+    "name": "VEED",
+    "category": "Audio & Video",
+    "description": "Browser video editor with AI-assisted captioning and editing tools.",
+    "tasks": [
+      "add automatic subtitles",
+      "edit social video online",
+      "generate short captioned video"
+    ],
+    "url": "https://www.veed.io/",
+    "source_url": "https://www.veed.io/learn/what-is-veed",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "kapwing",
+    "name": "Kapwing",
+    "category": "Audio & Video",
+    "description": "Collaborative online video editing with AI features.",
+    "tasks": [
+      "resize video for social platforms",
+      "caption video",
+      "repurpose long recording into clips"
+    ],
+    "url": "https://www.kapwing.com/",
+    "source_url": "https://www.kapwing.com/help/kapwing-faq/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "opusclip",
+    "name": "OpusClip",
+    "category": "Audio & Video",
+    "description": "AI-assisted repurposing of long videos into short clips.",
+    "tasks": [
+      "turn podcast video into shorts",
+      "identify highlights in long content",
+      "create social video clips"
+    ],
+    "url": "https://www.opus.pro/",
+    "source_url": "https://www.opus.pro/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "invideo-ai",
+    "name": "InVideo AI",
+    "category": "Audio & Video",
+    "description": "Prompt-driven video composition for digital content.",
+    "tasks": [
+      "generate video from script",
+      "create explainer video",
+      "produce marketing video draft"
+    ],
+    "url": "https://invideo.io/ai/",
+    "source_url": "https://invideo.io/make/ai-video-generator/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "pictory",
+    "name": "Pictory",
+    "category": "Audio & Video",
+    "description": "AI-assisted video creation and repurposing from written or recorded content.",
+    "tasks": [
+      "turn article into video",
+      "create video summary",
+      "repurpose recorded content"
+    ],
+    "url": "https://pictory.ai/",
+    "source_url": "https://pictory.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "suno",
+    "name": "Suno",
+    "category": "Audio & Video",
+    "description": "Generative music platform for producing original song and audio concepts from prompts.",
+    "tasks": [
+      "create original song sketch",
+      "generate musical demo",
+      "experiment with music genres"
+    ],
+    "url": "https://suno.com/",
+    "source_url": "https://help.suno.com/en/articles/13924801",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "udio",
+    "name": "Udio",
+    "category": "Audio & Video",
+    "description": "Generative music platform for making original musical ideas.",
+    "tasks": [
+      "generate original music demo",
+      "explore musical styles",
+      "create song idea from prompt"
+    ],
+    "url": "https://www.udio.com/",
+    "source_url": "https://help.udio.com/en/articles/10716509-explore-the-udio-interface",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "murf",
+    "name": "Murf",
+    "category": "Audio & Video",
+    "description": "AI text-to-speech and voiceover production tools.",
+    "tasks": [
+      "create narration from script",
+      "generate e-learning voiceover",
+      "produce professional synthetic speech"
+    ],
+    "url": "https://murf.ai/",
+    "source_url": "https://murf.ai/api/docs/introduction/overview",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "speechify",
+    "name": "Speechify",
+    "category": "Audio & Video",
+    "description": "AI-powered text-to-speech tools for listening to written material.",
+    "tasks": [
+      "listen to text aloud",
+      "convert reading materials to speech",
+      "create audio version of document"
+    ],
+    "url": "https://speechify.com/",
+    "source_url": "https://speechify.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "adobe-podcast",
+    "name": "Adobe Podcast",
+    "category": "Audio & Video",
+    "description": "AI-assisted audio recording and speech enhancement tools.",
+    "tasks": [
+      "clean noisy speech recording",
+      "enhance podcast audio",
+      "improve spoken dialogue quality"
+    ],
+    "url": "https://podcast.adobe.com/",
+    "source_url": "https://helpx.adobe.com/in/acrobat/desktop/use-acrobat-ai/podcasts/about-podcasts.html",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "auphonic",
+    "name": "Auphonic",
+    "category": "Audio & Video",
+    "description": "Automated audio post-production and speech enhancement.",
+    "tasks": [
+      "normalize podcast volume",
+      "reduce background noise",
+      "prepare audio recording for publishing"
+    ],
+    "url": "https://auphonic.com/",
+    "source_url": "https://auphonic.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "lalal-ai",
+    "name": "LALAL.AI",
+    "category": "Audio & Video",
+    "description": "AI audio source separation for extracting components from recordings.",
+    "tasks": [
+      "separate vocals from instrumentals",
+      "isolate audio stems",
+      "extract spoken or musical components"
+    ],
+    "url": "https://www.lalal.ai/",
+    "source_url": "https://www.lalal.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "elicit",
+    "name": "Elicit",
+    "category": "Research",
+    "description": "Research assistant for finding and organizing evidence from academic papers.",
+    "tasks": [
+      "conduct literature search",
+      "extract findings from research papers",
+      "compare evidence across studies"
+    ],
+    "url": "https://elicit.com/",
+    "source_url": "https://support.elicit.com/en/articles/14757543-getting-started-with-elicit-which-workflow-should-i-use",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "consensus",
+    "name": "Consensus",
+    "category": "Research",
+    "description": "AI-assisted scientific search for research-based answers.",
+    "tasks": [
+      "find evidence from academic studies",
+      "answer scientific question using papers",
+      "compare scientific findings"
+    ],
+    "url": "https://consensus.app/",
+    "source_url": "https://help.consensus.app/en/articles/9922673-how-consensus-works",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "scite",
+    "name": "Scite",
+    "category": "Research",
+    "description": "Research discovery tool that provides context around citations and scholarly claims.",
+    "tasks": [
+      "check citation context",
+      "find studies supporting a scientific claim",
+      "explore research disagreements"
+    ],
+    "url": "https://scite.ai/",
+    "source_url": "https://scite.ai/features",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "semantic-scholar",
+    "name": "Semantic Scholar",
+    "category": "Research",
+    "description": "AI-powered academic literature discovery and paper search.",
+    "tasks": [
+      "find scholarly papers by topic",
+      "explore relevant research",
+      "discover related scientific articles"
+    ],
+    "url": "https://www.semanticscholar.org/",
+    "source_url": "https://webflow.semanticscholar.org/product/semantic-reader",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "researchrabbit",
+    "name": "ResearchRabbit",
+    "category": "Research",
+    "description": "Research discovery service for exploring networks of related papers and authors.",
+    "tasks": [
+      "discover connected research papers",
+      "map a literature review",
+      "find related authors"
+    ],
+    "url": "https://www.researchrabbit.ai/",
+    "source_url": "https://www.researchrabbit.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "connected-papers",
+    "name": "Connected Papers",
+    "category": "Research",
+    "description": "Visual discovery of related scholarly papers through similarity networks.",
+    "tasks": [
+      "map research literature around a paper",
+      "find related scientific publications",
+      "explore research landscape"
+    ],
+    "url": "https://www.connectedpapers.com/",
+    "source_url": "https://www.connectedpapers.com/about",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "litmaps",
+    "name": "Litmaps",
+    "category": "Research",
+    "description": "Research literature mapping and discovery tool.",
+    "tasks": [
+      "build citation map",
+      "discover related academic papers",
+      "organize literature search"
+    ],
+    "url": "https://www.litmaps.com/",
+    "source_url": "https://www.litmaps.com/features",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "scispace",
+    "name": "SciSpace",
+    "category": "Research",
+    "description": "AI-assisted scholarly reading and research discovery platform.",
+    "tasks": [
+      "explain a research paper",
+      "ask questions about scientific PDF",
+      "find relevant literature"
+    ],
+    "url": "https://scispace.com/",
+    "source_url": "https://www.scispace.com/help/en/articles/10706821-how-scispace-search-works",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "scholarcy",
+    "name": "Scholarcy",
+    "category": "Research",
+    "description": "AI-assisted summarization and organization of scholarly documents.",
+    "tasks": [
+      "summarize research paper",
+      "extract key study points",
+      "make article summary cards"
+    ],
+    "url": "https://www.scholarcy.com/",
+    "source_url": "https://www.scholarcy.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "explainpaper",
+    "name": "Explainpaper",
+    "category": "Research",
+    "description": "Assisted reading of academic papers with explanations of difficult passages.",
+    "tasks": [
+      "explain complex scientific paragraph",
+      "understand paper terminology",
+      "read technical research paper"
+    ],
+    "url": "https://www.explainpaper.com/",
+    "source_url": "https://www.explainpaper.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "humata",
+    "name": "Humata",
+    "category": "Research",
+    "description": "AI-assisted question answering over supplied documents.",
+    "tasks": [
+      "ask questions about long document",
+      "find information in uploaded PDF",
+      "summarize technical document"
+    ],
+    "url": "https://www.humata.ai/",
+    "source_url": "https://www.humata.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "chatpdf",
+    "name": "ChatPDF",
+    "category": "Research",
+    "description": "Document question answering over uploaded PDF files.",
+    "tasks": [
+      "ask PDF content questions",
+      "find specific information in document",
+      "understand lengthy PDF"
+    ],
+    "url": "https://www.chatpdf.com/",
+    "source_url": "https://www.chatpdf.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "khanmigo",
+    "name": "Khanmigo",
+    "category": "Research",
+    "description": "AI-supported educational tutoring from Khan Academy.",
+    "tasks": [
+      "get guided practice on math",
+      "learn a concept step by step",
+      "receive hints rather than direct answers"
+    ],
+    "url": "https://www.khanacademy.org/khan-labs",
+    "source_url": "https://support.khanacademy.org/hc/en-us/articles/13860282793869-What-are-the-Community-Guidelines-for-Khanmigo",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "quizlet",
+    "name": "Quizlet",
+    "category": "Research",
+    "description": "Digital study platform with AI-supported learning and practice features.",
+    "tasks": [
+      "make flashcards from notes",
+      "practice study questions",
+      "review vocabulary"
+    ],
+    "url": "https://quizlet.com/",
+    "source_url": "https://quizlet.com/in",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "magicschool",
+    "name": "MagicSchool",
+    "category": "Research",
+    "description": "AI tools designed for educators to develop teaching materials.",
+    "tasks": [
+      "draft lesson plan",
+      "create differentiated classroom activity",
+      "generate teacher resource"
+    ],
+    "url": "https://www.magicschool.ai/",
+    "source_url": "https://www.magicschool.ai/about-us",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "schoolai",
+    "name": "SchoolAI",
+    "category": "Research",
+    "description": "AI-supported educational experiences and classroom tools.",
+    "tasks": [
+      "create guided learning activity",
+      "help students explore subject",
+      "provide classroom AI learning experience"
+    ],
+    "url": "https://schoolai.com/",
+    "source_url": "https://help.schoolai.com/en/articles/11526179-use-the-build-your-own-tool",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "diffit",
+    "name": "Diffit",
+    "category": "Research",
+    "description": "AI-assisted educational resource generation and reading level adaptation.",
+    "tasks": [
+      "adapt reading passage for student level",
+      "create classroom questions",
+      "generate learning resources"
+    ],
+    "url": "https://web.diffit.me/",
+    "source_url": "https://web.diffit.me/diffit-certified-educator-course/chat",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "brisk-teaching",
+    "name": "Brisk Teaching",
+    "category": "Research",
+    "description": "AI-assisted teacher workflows for feedback and learning content.",
+    "tasks": [
+      "draft feedback on student writing",
+      "create classroom material",
+      "adapt educational content"
+    ],
+    "url": "https://www.briskteaching.com/",
+    "source_url": "https://help.briskteaching.com/hc/en-us/articles/50241696224020-Set-up-the-Brisk-Connector-for-Claude-and-ChatGPT",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "wolfram-notebook-assistant",
+    "name": "Wolfram Notebook Assistant",
+    "category": "Research",
+    "description": "AI-assisted support for Wolfram notebook and computational workflows.",
+    "tasks": [
+      "generate Wolfram Language code",
+      "explore symbolic calculation in notebook",
+      "assist computational research"
+    ],
+    "url": "https://www.wolfram.com/notebook-assistant/",
+    "source_url": "https://reference.wolfram.com/language/tutorial/NotebookAssistant.html.en",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "askyourpdf",
+    "name": "AskYourPDF",
+    "category": "Research",
+    "description": "AI question answering and support for exploring PDF documents.",
+    "tasks": [
+      "ask questions over uploaded report",
+      "extract key information from PDF",
+      "summarize document content"
+    ],
+    "url": "https://askyourpdf.com/",
+    "source_url": "https://askyourpdf.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "beautiful-ai",
+    "name": "Beautiful.ai",
+    "category": "Presentations",
+    "description": "Presentation design platform with automated layout and AI-assisted creation.",
+    "tasks": [
+      "design business presentation slides",
+      "format pitch deck layouts",
+      "generate structured slide deck"
+    ],
+    "url": "https://www.beautiful.ai/",
+    "source_url": "https://www.beautiful.ai/smart-slides",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "pitch",
+    "name": "Pitch",
+    "category": "Presentations",
+    "description": "Collaborative presentation tool with AI-assisted creation workflows.",
+    "tasks": [
+      "create startup pitch presentation",
+      "collaborate on slide deck",
+      "draft presentation slides"
+    ],
+    "url": "https://pitch.com/",
+    "source_url": "https://pitch.com/product",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "plus-ai",
+    "name": "Plus AI",
+    "category": "Presentations",
+    "description": "AI-assisted slide generation and editing for presentation workflows.",
+    "tasks": [
+      "generate professional slides from outline",
+      "rewrite presentation slide",
+      "create presentation in supported editor"
+    ],
+    "url": "https://plusai.com/",
+    "source_url": "https://plusai.com/ai-slide-deck-generator",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "slidesai",
+    "name": "SlidesAI",
+    "category": "Presentations",
+    "description": "AI-assisted conversion of text and topics into presentation slides.",
+    "tasks": [
+      "convert text into slides",
+      "create class presentation",
+      "draft slideshow from notes"
+    ],
+    "url": "https://www.slidesai.io/",
+    "source_url": "https://help.slidesai.io/what-is-slidesai-0gye5",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "decktopus",
+    "name": "Decktopus",
+    "category": "Presentations",
+    "description": "AI-assisted presentation creation and design platform.",
+    "tasks": [
+      "generate deck from topic",
+      "build business presentation",
+      "design presentation structure"
+    ],
+    "url": "https://www.decktopus.com/",
+    "source_url": "https://help.decktopus.com/en/articles/55-what-is-decktopus",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "presentations-ai",
+    "name": "Presentations.AI",
+    "category": "Presentations",
+    "description": "AI-assisted creation of slide decks from ideas and text.",
+    "tasks": [
+      "turn ideas into slide deck",
+      "generate sales presentation",
+      "draft conference slides"
+    ],
+    "url": "https://www.presentations.ai/",
+    "source_url": "https://www.presentations.ai/faq",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "slidesgo-ai-presentation-maker",
+    "name": "Slidesgo AI Presentation Maker",
+    "category": "Presentations",
+    "description": "AI-assisted presentation drafting with slide templates.",
+    "tasks": [
+      "generate educational presentation",
+      "make visual deck from topic",
+      "draft slide template"
+    ],
+    "url": "https://slidesgo.com/ai-presentations",
+    "source_url": "https://slidesgo.com/ai/presentation-maker",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "visme",
+    "name": "Visme",
+    "category": "Presentations",
+    "description": "Visual communication platform with AI-assisted design and presentation features.",
+    "tasks": [
+      "create infographic presentation",
+      "design visual report",
+      "build educational slides"
+    ],
+    "url": "https://www.visme.co/",
+    "source_url": "https://www.visme.co/features/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "prezi",
+    "name": "Prezi",
+    "category": "Presentations",
+    "description": "Presentation platform with AI-assisted content and visual storytelling.",
+    "tasks": [
+      "create nonlinear presentation",
+      "develop visual storytelling slides",
+      "create dynamic presentation"
+    ],
+    "url": "https://prezi.com/",
+    "source_url": "https://prezi.com/presentation-software/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "sendsteps",
+    "name": "Sendsteps",
+    "category": "Presentations",
+    "description": "Presentation platform with AI-generated slide and audience interaction support.",
+    "tasks": [
+      "create interactive presentation",
+      "generate audience quiz slides",
+      "draft presentation from topic"
+    ],
+    "url": "https://www.sendsteps.com/",
+    "source_url": "https://www.sendsteps.com/en/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "slidespeak",
+    "name": "SlideSpeak",
+    "category": "Presentations",
+    "description": "AI tools for generating and reviewing presentation content.",
+    "tasks": [
+      "generate PowerPoint slides from documents",
+      "summarize a presentation",
+      "ask questions about slide deck"
+    ],
+    "url": "https://slidespeak.co/",
+    "source_url": "https://slidespeak.co/features",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "powerpoint-copilot",
+    "name": "PowerPoint Copilot",
+    "category": "Presentations",
+    "description": "AI assistance within Microsoft 365 including PowerPoint workflows where supported.",
+    "tasks": [
+      "draft PowerPoint presentation from content",
+      "rewrite slide content",
+      "summarize existing presentation"
+    ],
+    "url": "https://www.microsoft.com/microsoft-365/copilot",
+    "source_url": "https://support.microsoft.com/en-us/powerpoint/edit-with-copilot-in-powerpoint",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "google-slides-gemini",
+    "name": "Google Slides Gemini",
+    "category": "Presentations",
+    "description": "Gemini assistance in Google Workspace, including supported Slides content workflows.",
+    "tasks": [
+      "draft slide content in Google Workspace",
+      "create images for presentation",
+      "support collaborative slide creation"
+    ],
+    "url": "https://workspace.google.com/solutions/ai/",
+    "source_url": "https://workspace.google.com/resources/presentation-ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "slidebean",
+    "name": "Slidebean",
+    "category": "Presentations",
+    "description": "Presentation platform for structuring startup and investor pitch decks with automated design support.",
+    "tasks": [
+      "create startup investor pitch deck",
+      "structure fundraising presentation",
+      "design business slides"
+    ],
+    "url": "https://slidebean.com/",
+    "source_url": "https://slidebean.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "popai",
+    "name": "PopAi",
+    "category": "Presentations",
+    "description": "AI-assisted document and presentation creation platform.",
+    "tasks": [
+      "generate slideshow from topic",
+      "review and summarize document",
+      "draft presentation outline"
+    ],
+    "url": "https://www.popai.pro/",
+    "source_url": "https://www.popai.pro/home",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "simplified",
+    "name": "Simplified",
+    "category": "Presentations",
+    "description": "Creative and marketing platform with AI-assisted content and presentation tools.",
+    "tasks": [
+      "draft branded presentation",
+      "generate marketing visuals",
+      "prepare content assets"
+    ],
+    "url": "https://simplified.com/",
+    "source_url": "https://simplified.com/ai-docs",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "designs-ai",
+    "name": "Designs.ai",
+    "category": "Presentations",
+    "description": "AI creative suite supporting visual content and design generation.",
+    "tasks": [
+      "generate business creative assets",
+      "create promotional presentation visuals",
+      "design branded content"
+    ],
+    "url": "https://designs.ai/",
+    "source_url": "https://designs.ai/en/about",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "napkin-ai",
+    "name": "Napkin AI",
+    "category": "Presentations",
+    "description": "Transforms written ideas into visual explanations and diagrams.",
+    "tasks": [
+      "turn text into diagram",
+      "visualize presentation concept",
+      "create explanatory graphics for slides"
+    ],
+    "url": "https://www.napkin.ai/",
+    "source_url": "https://www.napkin.ai/ai-transparency/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "piktochart",
+    "name": "Piktochart",
+    "category": "Presentations",
+    "description": "AI-assisted infographic and visual report design platform.",
+    "tasks": [
+      "convert text to infographic",
+      "design data report visuals",
+      "create visual presentation assets"
+    ],
+    "url": "https://piktochart.com/",
+    "source_url": "https://piktochart.com/pikto-ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "venngage",
+    "name": "Venngage",
+    "category": "Presentations",
+    "description": "Infographic and business visual creation platform with AI-assisted tools.",
+    "tasks": [
+      "create process infographic",
+      "visualize report findings",
+      "generate educational visual diagram"
+    ],
+    "url": "https://venngage.com/",
+    "source_url": "https://help.venngage.com/hc/en-us/articles/39312878953485-AI-Editing-Hub-Make-and-Edit-with-AI",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "make",
+    "name": "Make",
+    "category": "Automation",
+    "description": "Visual workflow automation platform supporting AI app integrations.",
+    "tasks": [
+      "automate processes across applications",
+      "connect business systems without code",
+      "build multi-step workflow"
+    ],
+    "url": "https://www.make.com/",
+    "source_url": "https://cdn.make.com/cms/documents/product-description.pdf#page=1",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "category": "Automation",
+    "description": "Workflow automation platform supporting programmable AI and tool integrations.",
+    "tasks": [
+      "build AI agent workflow",
+      "connect API services",
+      "automate multi-step business processes"
+    ],
+    "url": "https://n8n.io/",
+    "source_url": "https://docs.n8n.io/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "bardeen",
+    "name": "Bardeen",
+    "category": "Automation",
+    "description": "AI-assisted browser and business workflow automation.",
+    "tasks": [
+      "automate repetitive browser tasks",
+      "streamline sales research workflow",
+      "connect data collection tasks"
+    ],
+    "url": "https://www.bardeen.ai/",
+    "source_url": "https://www.bardeen.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "gumloop",
+    "name": "Gumloop",
+    "category": "Automation",
+    "description": "Visual platform for creating AI-powered workflows and automations.",
+    "tasks": [
+      "build AI document processing workflow",
+      "automate repetitive research",
+      "connect language models and apps"
+    ],
+    "url": "https://www.gumloop.com/",
+    "source_url": "https://www.gumloop.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "lindy",
+    "name": "Lindy",
+    "category": "Automation",
+    "description": "AI assistant and agent platform for business workflows.",
+    "tasks": [
+      "automate scheduling and admin work",
+      "build task handling agent",
+      "streamline customer workflow"
+    ],
+    "url": "https://www.lindy.ai/",
+    "source_url": "https://docs.lindy.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "relevance-ai",
+    "name": "Relevance AI",
+    "category": "Automation",
+    "description": "Platform for building AI agents and multi-step automated tasks.",
+    "tasks": [
+      "create business AI agent",
+      "design tool using language models",
+      "orchestrate agent workflow"
+    ],
+    "url": "https://relevanceai.com/",
+    "source_url": "https://relevanceai.com/features",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "workato",
+    "name": "Workato",
+    "category": "Automation",
+    "description": "Enterprise integration and automation platform with AI capabilities.",
+    "tasks": [
+      "automate enterprise workflows",
+      "connect business systems",
+      "orchestrate operations automation"
+    ],
+    "url": "https://www.workato.com/",
+    "source_url": "https://www.workato.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "tray-ai",
+    "name": "Tray.ai",
+    "category": "Automation",
+    "description": "Integration and AI-enabled workflow automation platform.",
+    "tasks": [
+      "connect enterprise applications",
+      "orchestrate AI workflows",
+      "automate data movement"
+    ],
+    "url": "https://tray.ai/",
+    "source_url": "https://tray.ai/documentation/platform/introduction/getting-started/introduction",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "pipedream",
+    "name": "Pipedream",
+    "category": "Automation",
+    "description": "Developer platform for integrating apps and APIs into AI agent tools and software.",
+    "tasks": [
+      "connect APIs to AI application",
+      "give agent access to supported apps",
+      "integrate app authentication and tool calls"
+    ],
+    "url": "https://pipedream.com/",
+    "source_url": "https://pipedream.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "microsoft-power-automate",
+    "name": "Microsoft Power Automate",
+    "category": "Automation",
+    "description": "Workflow automation platform supporting business apps and AI-assisted process development.",
+    "tasks": [
+      "automate spreadsheet approval",
+      "connect Microsoft business apps",
+      "build repetitive office workflows"
+    ],
+    "url": "https://www.microsoft.com/power-platform/products/power-automate",
+    "source_url": "https://learn.microsoft.com/en-us/power-automate/flow-types",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "uipath",
+    "name": "UiPath",
+    "category": "Automation",
+    "description": "Automation platform combining robotic process automation and AI capabilities.",
+    "tasks": [
+      "automate repetitive desktop processes",
+      "extract document data",
+      "orchestrate business process automation"
+    ],
+    "url": "https://www.uipath.com/",
+    "source_url": "https://www.uipath.com/about-us",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "automation-anywhere",
+    "name": "Automation Anywhere",
+    "category": "Automation",
+    "description": "Intelligent automation platform for automating enterprise processes.",
+    "tasks": [
+      "automate business repetitive steps",
+      "process business documents",
+      "manage robotic workflow automation"
+    ],
+    "url": "https://www.automationanywhere.com/",
+    "source_url": "https://www.automationanywhere.com/products",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "intercom-fin",
+    "name": "Intercom Fin",
+    "category": "Automation",
+    "description": "AI customer service agent designed for answering support queries.",
+    "tasks": [
+      "answer customer support questions",
+      "automate help center conversations",
+      "resolve recurring support requests"
+    ],
+    "url": "https://www.intercom.com/fin",
+    "source_url": "https://www.intercom.com/help/en/articles/9515824-what-is-fin",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "zendesk-ai",
+    "name": "Zendesk AI",
+    "category": "Automation",
+    "description": "AI-supported customer service and help desk workflows.",
+    "tasks": [
+      "triage customer support tickets",
+      "suggest agent responses",
+      "automate support conversations"
+    ],
+    "url": "https://www.zendesk.com/ai/",
+    "source_url": "https://www.zendesk.com/service/ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "tidio-lyro",
+    "name": "Tidio Lyro",
+    "category": "Automation",
+    "description": "AI customer service chatbot for supported website workflows.",
+    "tasks": [
+      "answer ecommerce customer questions",
+      "automate website support chat",
+      "handle common help inquiries"
+    ],
+    "url": "https://www.tidio.com/lyro/",
+    "source_url": "https://help.tidio.com/articles/lyro-explained/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "ada",
+    "name": "Ada",
+    "category": "Automation",
+    "description": "AI-powered customer service automation platform.",
+    "tasks": [
+      "automate support requests",
+      "answer customer queries using knowledge",
+      "build support automation"
+    ],
+    "url": "https://www.ada.cx/",
+    "source_url": "https://docs.ada.cx/docs/welcome",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "gorgias",
+    "name": "Gorgias",
+    "category": "Automation",
+    "description": "Ecommerce helpdesk platform with AI-assisted customer support.",
+    "tasks": [
+      "automate online store support",
+      "answer product and order inquiries",
+      "manage ecommerce helpdesk"
+    ],
+    "url": "https://www.gorgias.com/",
+    "source_url": "https://www.gorgias.com/ai-agent",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "hubspot-breeze",
+    "name": "HubSpot Breeze",
+    "category": "Automation",
+    "description": "AI assistance for supported customer relationship and marketing workflows.",
+    "tasks": [
+      "draft CRM related content",
+      "support sales productivity",
+      "automate marketing tasks"
+    ],
+    "url": "https://www.hubspot.com/products/artificial-intelligence",
+    "source_url": "https://knowledge.hubspot.com/ai/use-breeze-assistant",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "salesforce-agentforce",
+    "name": "Salesforce Agentforce",
+    "category": "Automation",
+    "description": "Enterprise AI agent platform for customer and business workflows.",
+    "tasks": [
+      "build CRM based AI assistant",
+      "automate customer service workflow",
+      "support sales agent tasks"
+    ],
+    "url": "https://www.salesforce.com/agentforce/",
+    "source_url": "https://developer.salesforce.com/docs/ai/agentforce/guide/get-started.html",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "dify",
+    "name": "Dify",
+    "category": "Automation",
+    "description": "Open-source platform for building model-powered applications and agent workflows.",
+    "tasks": [
+      "create retrieval augmented generation app",
+      "build LLM workflow",
+      "develop AI assistant with knowledge base"
+    ],
+    "url": "https://dify.ai/",
+    "source_url": "https://docs.dify.ai/en/cloud/use-dify/knowledge-base/overview",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "microsoft-power-bi-copilot",
+    "name": "Microsoft Power BI Copilot",
+    "category": "Data & Mathematics",
+    "description": "Business intelligence platform with Copilot support where licensed.",
+    "tasks": [
+      "explore business dashboard data",
+      "generate report summary",
+      "create visual analytics report"
+    ],
+    "url": "https://www.microsoft.com/power-platform/products/power-bi",
+    "source_url": "https://learn.microsoft.com/en-us/fabric/iq/connectors/copilot-power-bi-fabric",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "tableau",
+    "name": "Tableau",
+    "category": "Data & Mathematics",
+    "description": "Visual analytics platform with AI-supported insight and analytical features.",
+    "tasks": [
+      "analyze business performance data",
+      "create interactive dashboard",
+      "discover trends in metrics"
+    ],
+    "url": "https://www.tableau.com/",
+    "source_url": "https://www.tableau.com/why-tableau/what-is-tableau",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "thoughtspot",
+    "name": "ThoughtSpot",
+    "category": "Data & Mathematics",
+    "description": "Search-oriented and AI-assisted analytics for business data.",
+    "tasks": [
+      "ask natural language questions about business data",
+      "discover insights from metrics",
+      "explore data without complex queries"
+    ],
+    "url": "https://www.thoughtspot.com/",
+    "source_url": "https://docs.thoughtspot.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "dataiku",
+    "name": "Dataiku",
+    "category": "Data & Mathematics",
+    "description": "Platform for collaborative data analytics, machine learning and AI workflows.",
+    "tasks": [
+      "build predictive analytics workflow",
+      "prepare data for machine learning",
+      "manage data science project"
+    ],
+    "url": "https://www.dataiku.com/",
+    "source_url": "https://developer.dataiku.com/12/getting-started/intro-value/index.html",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "datarobot",
+    "name": "DataRobot",
+    "category": "Data & Mathematics",
+    "description": "Enterprise predictive and generative AI development platform.",
+    "tasks": [
+      "train and evaluate predictive models",
+      "automate machine learning workflow",
+      "manage AI model deployment"
+    ],
+    "url": "https://www.datarobot.com/",
+    "source_url": "https://docs.datarobot.com/latest/en/docs/install/install-config/index.html",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "h2o-ai",
+    "name": "H2O.ai",
+    "category": "Data & Mathematics",
+    "description": "Machine learning and AI tooling for training and operationalizing models.",
+    "tasks": [
+      "build automated machine learning model",
+      "predict tabular outcomes",
+      "compare machine learning algorithms"
+    ],
+    "url": "https://h2o.ai/",
+    "source_url": "https://h2o.ai/platform",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "akkio",
+    "name": "Akkio",
+    "category": "Data & Mathematics",
+    "description": "AI-powered analytics and prediction platform for business data.",
+    "tasks": [
+      "predict business outcomes",
+      "analyze spreadsheet data",
+      "build predictive model without code"
+    ],
+    "url": "https://www.akkio.com/",
+    "source_url": "https://docs.akkio.com/akkio-help-center/akkio-overview/what-is-akkio",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "alteryx",
+    "name": "Alteryx",
+    "category": "Data & Mathematics",
+    "description": "Analytics automation platform with machine learning and AI-supported workflows.",
+    "tasks": [
+      "clean and transform business data",
+      "automate analytics pipeline",
+      "build predictive analytics process"
+    ],
+    "url": "https://www.alteryx.com/",
+    "source_url": "https://help.alteryx.com/ask-alteryx/en/ask-alteryx.html",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "knime",
+    "name": "KNIME",
+    "category": "Data & Mathematics",
+    "description": "Visual analytics platform for data preparation and machine learning.",
+    "tasks": [
+      "create visual machine learning pipeline",
+      "automate data cleaning",
+      "build predictive data model"
+    ],
+    "url": "https://www.knime.com/",
+    "source_url": "https://www.knime.com/software-overview",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "altair-rapidminer",
+    "name": "Altair AI Studio (RapidMiner)",
+    "category": "Data & Mathematics",
+    "description": "Data science and machine learning platform for analytics workflows.",
+    "tasks": [
+      "prepare data and train prediction model",
+      "build visual data science pipeline",
+      "compare analytical models"
+    ],
+    "url": "https://altair.com/altair-rapidminer",
+    "source_url": "https://community.altair.com/discussion/63856/altair-ai-studio-rapidminer-for-first-robotics-free-data-analytics-software",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "obviously-ai",
+    "name": "Obviously AI",
+    "category": "Data & Mathematics",
+    "description": "No-code machine learning platform for business prediction.",
+    "tasks": [
+      "predict customer churn",
+      "generate sales prediction",
+      "create tabular prediction model"
+    ],
+    "url": "https://www.obviously.ai/",
+    "source_url": "https://obviously.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "v7-go",
+    "name": "V7 Go",
+    "category": "Data & Mathematics",
+    "description": "AI-assisted document and data processing workflow platform.",
+    "tasks": [
+      "extract structured data from documents",
+      "classify business records",
+      "automate document processing"
+    ],
+    "url": "https://www.v7labs.com/go",
+    "source_url": "https://www.v7labs.com/terms/psd-go",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "rows",
+    "name": "Rows",
+    "category": "Data & Mathematics",
+    "description": "Spreadsheet platform with AI-assisted data analysis and integrations.",
+    "tasks": [
+      "analyze spreadsheet using AI",
+      "connect data to spreadsheet",
+      "generate spreadsheet summaries"
+    ],
+    "url": "https://rows.com/",
+    "source_url": "https://rows.com/features",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "formula-bot",
+    "name": "Formula Bot",
+    "category": "Data & Mathematics",
+    "description": "AI-assisted spreadsheet and data analysis tool.",
+    "tasks": [
+      "generate Excel formula",
+      "analyze spreadsheet data",
+      "explain spreadsheet calculation"
+    ],
+    "url": "https://formulabot.com/",
+    "source_url": "https://app-staging.formulabot.com/docs/get-started/what-is-formula-bot",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "numerous-ai",
+    "name": "Numerous.ai",
+    "category": "Data & Mathematics",
+    "description": "AI spreadsheet functionality for text operations inside supported spreadsheets.",
+    "tasks": [
+      "classify spreadsheet rows",
+      "generate spreadsheet text",
+      "extract information from spreadsheet cells"
+    ],
+    "url": "https://numerous.ai/",
+    "source_url": "https://numerous.ai/onboarding/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "jupyter-ai",
+    "name": "Jupyter AI",
+    "category": "Data & Mathematics",
+    "description": "Open-source extension linking AI assistants and computational notebook workflows in JupyterLab.",
+    "tasks": [
+      "integrate AI into Jupyter notebook",
+      "explain Python notebook code",
+      "experiment with generative AI in notebook"
+    ],
+    "url": "https://github.com/jupyterlab/jupyter-ai",
+    "source_url": "https://github.com/jupyterlab/jupyter-ai",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "polymer",
+    "name": "Polymer",
+    "category": "Data & Mathematics",
+    "description": "AI-assisted business intelligence and dashboard creation platform.",
+    "tasks": [
+      "explore spreadsheet data visually",
+      "create business dashboard",
+      "find data patterns"
+    ],
+    "url": "https://www.polymersearch.com/",
+    "source_url": "https://www.polymersearch.com/embedded-analytics-guides/polymer-embedded-analytics",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "zoho-analytics",
+    "name": "Zoho Analytics",
+    "category": "Data & Mathematics",
+    "description": "Self-service BI with AI-assisted analysis and business reporting features.",
+    "tasks": [
+      "create business KPI dashboard",
+      "ask questions about sales data",
+      "analyze report trends"
+    ],
+    "url": "https://www.zoho.com/analytics/",
+    "source_url": "https://www.zoho.com/analytics/help/zia/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "wolfram-mathematica",
+    "name": "Wolfram Mathematica",
+    "category": "Data & Mathematics",
+    "description": "Computational environment with symbolic, numeric and machine learning capabilities.",
+    "tasks": [
+      "solve symbolic mathematics",
+      "visualize scientific data",
+      "build computational machine learning model"
+    ],
+    "url": "https://www.wolfram.com/mathematica/",
+    "source_url": "https://www.wolfram.com/mathematica/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "graphext",
+    "name": "Graphext",
+    "category": "Data & Mathematics",
+    "description": "Visual data exploration and machine learning analytics platform.",
+    "tasks": [
+      "discover clusters in customer data",
+      "explore dataset patterns",
+      "analyze business segments"
+    ],
+    "url": "https://www.graphext.com/",
+    "source_url": "https://www.graphext.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "roboflow",
+    "name": "Roboflow",
+    "category": "Machine Learning",
+    "description": "Computer vision development platform for dataset preparation, training and deployment.",
+    "tasks": [
+      "label object detection images",
+      "train computer vision model",
+      "deploy custom vision model"
+    ],
+    "url": "https://roboflow.com/",
+    "source_url": "https://roboflow.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "ultralytics",
+    "name": "Ultralytics",
+    "category": "Machine Learning",
+    "description": "Computer vision ecosystem for object detection and related tasks.",
+    "tasks": [
+      "detect objects in images",
+      "train custom YOLO model",
+      "run computer vision inference"
+    ],
+    "url": "https://www.ultralytics.com/",
+    "source_url": "https://docs.ultralytics.com/help/FAQ",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "label-studio",
+    "name": "Label Studio",
+    "category": "Machine Learning",
+    "description": "Data labeling platform for building machine learning training datasets.",
+    "tasks": [
+      "annotate text or image dataset",
+      "prepare labeled training examples",
+      "review machine learning annotations"
+    ],
+    "url": "https://labelstud.io/",
+    "source_url": "https://labelstud.io/guide/get_started.html",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "weights-biases",
+    "name": "Weights & Biases",
+    "category": "Machine Learning",
+    "description": "Tools for tracking and managing machine learning experiments and model evaluation.",
+    "tasks": [
+      "track model training experiments",
+      "compare hyperparameters",
+      "visualize model metrics"
+    ],
+    "url": "https://wandb.ai/",
+    "source_url": "https://wandb.ai/site/company/about-us/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "mlflow",
+    "name": "MLflow",
+    "category": "Machine Learning",
+    "description": "Open-source platform for managing the machine learning model lifecycle.",
+    "tasks": [
+      "track experiment results",
+      "register trained machine learning model",
+      "manage model development lifecycle"
+    ],
+    "url": "https://mlflow.org/",
+    "source_url": "https://www.mlflow.org/docs/latest/introduction/index.html",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "comet",
+    "name": "Comet",
+    "category": "Machine Learning",
+    "description": "Machine learning experiment tracking and model management platform.",
+    "tasks": [
+      "compare training runs",
+      "track machine learning metrics",
+      "analyze model experiment performance"
+    ],
+    "url": "https://www.comet.com/",
+    "source_url": "https://www.comet.com/site/products/ml-experiment-tracking/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "google-colab",
+    "name": "Google Colab",
+    "category": "Machine Learning",
+    "description": "Browser-based notebook environment commonly used to develop and run AI models.",
+    "tasks": [
+      "run Python machine learning notebook",
+      "experiment with neural network",
+      "practice data science in browser"
+    ],
+    "url": "https://colab.research.google.com/",
+    "source_url": "https://research.google.com/colaboratory/faq.html",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "kaggle",
+    "name": "Kaggle",
+    "category": "Machine Learning",
+    "description": "Machine learning community for datasets, notebooks and model competitions.",
+    "tasks": [
+      "find training dataset",
+      "practice machine learning competition",
+      "run data science notebook"
+    ],
+    "url": "https://www.kaggle.com/",
+    "source_url": "https://www.kaggle.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "gradio",
+    "name": "Gradio",
+    "category": "Machine Learning",
+    "description": "Python framework for building interactive interfaces around machine learning models.",
+    "tasks": [
+      "create ML model web demo",
+      "build prediction interface",
+      "share AI model prototype"
+    ],
+    "url": "https://www.gradio.app/",
+    "source_url": "https://gradio.app/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "streamlit",
+    "name": "Streamlit",
+    "category": "Machine Learning",
+    "description": "Python framework for building data and machine learning applications.",
+    "tasks": [
+      "create interactive data dashboard",
+      "publish ML application prototype",
+      "build prediction interface in Python"
+    ],
+    "url": "https://streamlit.io/",
+    "source_url": "https://docs.streamlit.io/get-started",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "langchain",
+    "name": "LangChain",
+    "category": "Machine Learning",
+    "description": "Framework ecosystem for building language-model applications and agents.",
+    "tasks": [
+      "build document RAG pipeline",
+      "develop tool calling AI agent",
+      "connect LLM to external sources"
+    ],
+    "url": "https://www.langchain.com/",
+    "source_url": "https://www.langchain.com/langchain",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "llamaindex",
+    "name": "LlamaIndex",
+    "category": "Machine Learning",
+    "description": "Data framework for retrieval-augmented language-model applications.",
+    "tasks": [
+      "index documents for RAG",
+      "build source grounded assistant",
+      "retrieve knowledge from document collection"
+    ],
+    "url": "https://www.llamaindex.ai/",
+    "source_url": "https://www.llamaindex.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "haystack",
+    "name": "Haystack",
+    "category": "Machine Learning",
+    "description": "Open-source framework for building retrieval and language-model pipelines.",
+    "tasks": [
+      "build document search pipeline",
+      "create retrieval augmented question answering",
+      "orchestrate LLM retrieval components"
+    ],
+    "url": "https://haystack.deepset.ai/",
+    "source_url": "https://docs.haystack.deepset.ai/docs/intro",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "pinecone",
+    "name": "Pinecone",
+    "category": "Machine Learning",
+    "description": "Vector database platform for similarity search and AI application retrieval.",
+    "tasks": [
+      "store text embeddings",
+      "build semantic similarity search",
+      "retrieve documents for RAG"
+    ],
+    "url": "https://www.pinecone.io/",
+    "source_url": "https://www.pinecone.io/pinecone-answers/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "weaviate",
+    "name": "Weaviate",
+    "category": "Machine Learning",
+    "description": "Vector database supporting AI retrieval and hybrid search.",
+    "tasks": [
+      "index document embeddings",
+      "build vector similarity search",
+      "store knowledge for RAG application"
+    ],
+    "url": "https://weaviate.io/",
+    "source_url": "https://weaviate.io/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "qdrant",
+    "name": "Qdrant",
+    "category": "Machine Learning",
+    "description": "Vector similarity search database for AI and retrieval applications.",
+    "tasks": [
+      "search nearest embedding vectors",
+      "store document vectors",
+      "build semantic recommendation system"
+    ],
+    "url": "https://qdrant.tech/",
+    "source_url": "https://qdrant.tech/documentation/agentic-tools/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "ollama",
+    "name": "Ollama",
+    "category": "Machine Learning",
+    "description": "Local runtime for running supported language models on a computer.",
+    "tasks": [
+      "run language model locally",
+      "experiment with offline AI assistant",
+      "serve local model for app"
+    ],
+    "url": "https://ollama.com/",
+    "source_url": "https://docs.ollama.com/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "lm-studio",
+    "name": "LM Studio",
+    "category": "Machine Learning",
+    "description": "Desktop application for running and experimenting with supported local language models.",
+    "tasks": [
+      "test language model on laptop",
+      "run offline chatbot",
+      "experiment with local LLM server"
+    ],
+    "url": "https://lmstudio.ai/",
+    "source_url": "https://lmstudio.ai/docs/app",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "replicate",
+    "name": "Replicate",
+    "category": "Machine Learning",
+    "description": "Platform for running machine learning models through hosted APIs.",
+    "tasks": [
+      "run image generation model API",
+      "experiment with hosted model inference",
+      "integrate pretrained AI model"
+    ],
+    "url": "https://replicate.com/",
+    "source_url": "https://replicate.com/docs",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  },
+  {
+    "id": "together-ai",
+    "name": "Together AI",
+    "category": "Machine Learning",
+    "description": "Cloud platform for model inference and AI training workflows.",
+    "tasks": [
+      "integrate hosted language model",
+      "run AI inference API",
+      "fine tune supported language model"
+    ],
+    "url": "https://www.together.ai/",
+    "source_url": "https://www.together.ai/",
+    "source_checked": "2026-12-20",
+    "source_status": "Official provider reference located; individual features and access may change."
+  }
+]
